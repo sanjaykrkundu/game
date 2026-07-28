@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BoardNight</string>
+    <string name="title_activity_main">BoardNight</string>
+    <string name="package_name">com.boardnight.game</string>
+    <string name="custom_url_scheme">com.boardnight.game</string>
+</resources>
